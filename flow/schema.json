@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "properties": {
+    "operador": {
+      "type": "string"
+    },
+    "codigo_barras": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "quantidade": {
+      "type": "number"
+    },
+    "validade": {
+      "type": "string"
+    },
+    "endereco": {
+      "type": "string"
+    },
+    "origem_dispositivo": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "codigo_barras",
+    "quantidade"
+  ]
+}
